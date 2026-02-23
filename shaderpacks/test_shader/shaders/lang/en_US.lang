@@ -1,0 +1,22 @@
+# Test Shader Language File
+# This is a comment line
+
+option.VERTEX_SHADER=Vertex Shader Settings
+option.FRAGMENT_SHADER=Fragment Shader Settings
+option.SHADOW_QUALITY=Shadow Quality
+option.REFLECTION_RESOLUTION=Reflection Resolution
+option.AMBIENT_OCCLUSION=Ambient Occlusion
+option.VOLUMETRIC_CLOUDS=Volumetric Clouds
+option.TERRAIN_PARALLAX=Terrain Parallax Mapping
+option.WATER_WAVES=Water Waves
+option.LENS_FLARE=Lens Flare Effect
+option.BLOOM_INTENSITY=Bloom Intensity
+option.MOTION_BLUR=Motion Blur
+option.DEPTH_OF_FIELD=Depth of Field
+option.CHROMATIC_ABERRATION=Chromatic Aberration
+option.FILM_GRAIN=Film Grain
+option.VIGNETTE=Vignette Effect
+option.COLOR_GRADING=Color Grading
+option.EXPOSURE=Exposure Adjustment
+option.CONTRAST=Contrast Enhancement
+option.SATURATION=Saturation Control

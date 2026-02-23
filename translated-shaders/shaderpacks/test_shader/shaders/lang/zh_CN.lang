@@ -1,0 +1,22 @@
+# Test Shader Language File
+# This is a comment line
+
+option.VERTEX_SHADER=顶点着色器设置
+option.FRAGMENT_SHADER=片段着色器设置
+option.SHADOW_QUALITY=阴影质量
+option.REFLECTION_RESOLUTION=反射分辨率
+option.AMBIENT_OCCLUSION=环境光遮蔽
+option.VOLUMETRIC_CLOUDS=体积云
+option.TERRAIN_PARALLAX=地形视差映射
+option.WATER_WAVES=水波纹
+option.LENS_FLARE=镜头光晕效果
+option.BLOOM_INTENSITY=辉光强度
+option.MOTION_BLUR=运动模糊
+option.DEPTH_OF_FIELD=景深
+option.CHROMATIC_ABERRATION=色差
+option.FILM_GRAIN=胶片颗粒
+option.VIGNETTE=暗角效果
+option.COLOR_GRADING=色彩分级
+option.EXPOSURE=曝光调整
+option.CONTRAST=对比度增强
+option.SATURATION=饱和度控制

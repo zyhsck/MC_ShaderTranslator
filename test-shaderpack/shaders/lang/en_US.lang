@@ -1,0 +1,56 @@
+# Shader Language File for Testing
+
+# General Options
+option.screen=Screen
+option.quality=Quality
+option.performance=Performance
+option.shadow=Shadow
+option.lighting=Lighting
+
+# Quality Settings
+quality.low=Low
+quality.medium=Medium
+quality.high=High
+quality.ultra=Ultra
+
+# Shadow Options
+shadow.distance=Shadow Distance
+shadow.resolution=Shadow Resolution
+shadow.softness=Shadow Softness
+shadow.cascade=Shadow Cascade
+
+# Lighting Options
+lighting.ambient=Ambient Lighting
+lighting.diffuse=Diffuse Lighting
+lighting.specular=Specular Lighting
+lighting.emission=Emission
+
+# Water Effects
+water.waves=Water Waves
+water.reflection=Water Reflection
+water.refraction=Water Refraction
+water.transparency=Water Transparency
+
+# Performance Settings
+performance.vsync=Vertical Sync
+performance.fps=FPS Limit
+performance.antialiasing=Anti-aliasing
+performance.filtering=Texture Filtering
+
+# Visual Effects
+effects.fog=Fog Density
+effects.clouds=Cloud Quality
+effects.particles=Particle Effects
+effects.animation=Animation Speed
+
+# Advanced Options
+advanced.bloom=Bloom Effect
+advanced.motion_blur=Motion Blur
+advanced.depth_of_field=Depth of Field
+advanced.volumetric_lighting=Volumetric Lighting
+
+# Debug Options
+debug.wireframe=Wireframe Mode
+debug.show_normals=Show Normals
+debug.show_lighting=Show Lighting Debug
+debug.performance_monitor=Performance Monitor

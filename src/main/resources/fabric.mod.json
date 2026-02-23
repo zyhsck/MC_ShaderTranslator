@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "Shader Translator",
+	"version": "${version}",
+	"name": "Shader Translator",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"B站秃头程序圆"
+	],
+	"contact": {
+		"homepage": "https://github.com/zyhsck",
+		"sources": "https://github.com/zyhsck/ShaderTranslator"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/modid/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.shadertranslator.ModMain"
+		],
+		"client": [
+			"com.example.ExampleModClient"
+		]
+	},
+	"mixins": [
+		"modid.mixins.json",
+		{
+			"config": "modid.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
